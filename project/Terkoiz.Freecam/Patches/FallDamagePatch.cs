@@ -1,6 +1,5 @@
-﻿using System.Reflection;
-using EFT;
-using SPT.Reflection.Patching;
+using System.Reflection;
+using SPTushonka.Reflection.Patching;
 using EFT.HealthSystem;
 using HarmonyLib;
 
@@ -16,12 +15,12 @@ namespace Terkoiz.Freecam.Patches
         }
 
         [PatchPrefix]
-        public static bool PatchPrefix(ActiveHealthController __instance, float height, Player ___Player)
+        public static bool PatchPrefix(ActiveHealthController __instance, float height)
         {
             // WARNING: The 'HandleFall' method gets called every frame for every player and AI in a raid. Be very careful with logging or expensive operations in this prefix patch!
 
             // Check if it's our own player
-            if (___Player.IsAI)
+            if (__instance.Player.IsAI)
             {
                 return true; // Run original method
             }

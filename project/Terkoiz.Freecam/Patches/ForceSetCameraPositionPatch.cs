@@ -1,7 +1,7 @@
-﻿using System.Reflection;
+using System.Reflection;
 using EFT.CameraControl;
 using HarmonyLib;
-using SPT.Reflection.Patching;
+using SPTushonka.Reflection.Patching;
 
 namespace Terkoiz.Freecam.Patches
 {
@@ -13,7 +13,7 @@ namespace Terkoiz.Freecam.Patches
     {
         protected override MethodBase GetTargetMethod()
         {
-            return AccessTools.Method(typeof(CameraManager), nameof(CameraManager.ForceSetPosition));
+            return AccessTools.Method(typeof(CameraManagerRs), nameof(CameraManagerRs.ForceSetPosition));
         }
 
         [PatchPrefix]

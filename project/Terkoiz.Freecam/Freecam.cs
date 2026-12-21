@@ -1,4 +1,4 @@
-using JetBrains.Annotations;
+using System;
 using UnityEngine;
 
 namespace Terkoiz.Freecam
@@ -13,8 +13,11 @@ namespace Terkoiz.Freecam
     public class Freecam : MonoBehaviour
     {
         public bool IsActive = false;
+
+        public Freecam(IntPtr pointer) : base(pointer)
+        {
+        }
         
-        [UsedImplicitly]
         public void Update()
         {
             if (!IsActive)
@@ -83,7 +86,6 @@ namespace Terkoiz.Freecam
             }
         }
 
-        [UsedImplicitly]
         private void OnDestroy()
         {
             Destroy(this);

@@ -1,9 +1,8 @@
+using System;
 using Comfort.Common;
 using EFT;
 using EFT.CameraControl;
 using EFT.UI;
-using HarmonyLib;
-using JetBrains.Annotations;
 using Terkoiz.Freecam.Patches;
 using UnityEngine;
 
@@ -25,7 +24,10 @@ namespace Terkoiz.Freecam
         private bool _controlsToggled;
         public bool IsFreecamActive => _freeCamScript.IsActive || _controlsToggled;
 
-        [UsedImplicitly]
+        public FreecamController(IntPtr pointer) : base(pointer)
+        {
+        }
+
         public void Start()
         {
             // Get Main Camera
@@ -59,7 +61,6 @@ namespace Terkoiz.Freecam
             }
         }
         
-        [UsedImplicitly]
         public void Update()
         {
             if (FreecamPlugin.ToggleUi.Value.IsDown())
@@ -153,7 +154,7 @@ namespace Terkoiz.Freecam
             localPlayer.PointOfView = EPointOfView.ThirdPerson;
 
             // Get the PlayerBody reference. It's a protected field, so we have to use traverse to fetch it
-            var playerBody = Traverse.Create(localPlayer).Field<PlayerBody>("_playerBody").Value;
+            var playerBody = localPlayer._playerBody;
             if (playerBody != null)
             {
                 // We tell the PlayerBody class that it's in FreeCamera mode, and force an update of the Camera Controller view mode
@@ -235,7 +236,6 @@ namespace Terkoiz.Freecam
             return gameWorld.MainPlayer;
         }
 
-        [UsedImplicitly]
         public void OnDestroy()
         {
             // Destroy FreeCamScript before FreeCamController if exists

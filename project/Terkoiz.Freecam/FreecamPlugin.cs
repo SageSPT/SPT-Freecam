@@ -1,17 +1,18 @@
-﻿using BepInEx;
+using BepInEx;
 using BepInEx.Configuration;
 using BepInEx.Logging;
-using JetBrains.Annotations;
+using BepInEx.Unity.IL2CPP;
+using Il2CppInterop.Runtime.Injection;
 using Terkoiz.Freecam.Patches;
 using UnityEngine;
 using KeyboardShortcut = BepInEx.Configuration.KeyboardShortcut;
 
 namespace Terkoiz.Freecam
 {
-    [BepInPlugin("com.terkoiz.freecam", "Terkoiz.Freecam", "1.4.8")]
-    public class FreecamPlugin : BaseUnityPlugin
+    [BepInPlugin("com.terkoiz.freecam", "Terkoiz.Freecam", "1.4.9")]
+    public class FreecamPlugin : BasePlugin
     {
-        internal new static ManualLogSource Logger { get; private set; }
+        internal static ManualLogSource Logger { get; private set; }
 
         // Fall damage config entries
         private const string FallDamageSectionName = "Fall Damage";
@@ -41,11 +42,13 @@ namespace Terkoiz.Freecam
 
         public static FreecamController FreecamControllerInstance;
 
-        [UsedImplicitly]
-        internal void Start()
+        public override void Load()
         {
-            Logger = base.Logger;
+            Logger = Log;
             InitConfiguration();
+
+            ClassInjector.RegisterTypeInIl2Cpp<Freecam>();
+            ClassInjector.RegisterTypeInIl2Cpp<FreecamController>();
 
             new FreecamPatch().Enable();
             new FallDamagePatch().Enable();
