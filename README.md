@@ -13,6 +13,13 @@ The default controls are as follows:
 If you need to change them, press F12 in-game and expand the `Freecam #.#.#` section and configure your keybinds there.
 Alternatively, you can find the `com.terkoiz.freecam.cfg` file in your `BepInEx/config/` folder after you've started up the game at least once with Freecam installed, and change the keybinds there.
 
+### Localization
+
+Configuration menu labels and descriptions support JSON localization files stored in `BepInEx/plugins/Terkoiz.Freecam/locales/` (ships with `en.json` and `zh-CN.json`).
+
+- Set `General -> Language` in the F12 menu to `Auto` (detects your system UI language) or pick a specific locale.
+- To add another language, copy `locales/en.json` to `locales/<lang>.json` (for example `ja.json` or `ru.json`), translate the values, and restart the game.
+
 
 ### How to install
 

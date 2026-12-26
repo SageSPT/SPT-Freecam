@@ -1,0 +1,52 @@
+{
+  "section.general": "常规设置",
+  "section.fall_damage": "坠落伤害",
+  "section.keybinds": "快捷键",
+  "section.camera_settings": "镜头设置",
+  "section.toggles": "功能开关",
+
+  "language.name": "语言",
+  "language.description": "选择配置菜单的显示语言。“Auto”会自动检测系统语言。你可以在 locales 文件夹中添加更多 .json 语言文件。",
+
+  "global_disable_fall_damage.name": "全局禁用坠落伤害",
+  "global_disable_fall_damage.description": "完全禁用坠落伤害。这是使用自由视角时最安全的选项，将完全覆盖“智能防坠落伤害”设置。",
+
+  "smart_disable_fall_damage.name": "智能防坠落伤害",
+  "smart_disable_fall_damage.description": "仅在使用传送功能后暂时禁用坠落伤害，直到角色落地为止。这种方式更少作弊感，但有时可能不太稳定。",
+
+  "toggle_freecam.name": "开关自由视角",
+  "toggle_freecam.description": "用于开启或关闭自由视角模式的快捷键",
+
+  "toggle_freecam_controls.name": "切换自由视角控制",
+  "toggle_freecam_controls.description": "用于在自由视角模式下切换镜头控制与角色控制的快捷键",
+
+  "teleport_to_camera.name": "传送至镜头位置",
+  "teleport_to_camera.description": "将角色传送到当前镜头位置并退出自由视角的快捷键",
+
+  "toggle_ui.name": "开关界面显示",
+  "toggle_ui.description": "用于隐藏或显示游戏战斗界面的快捷键",
+
+  "camera_speed.name": "镜头移动速度",
+  "camera_speed.description": "镜头正常移动时的速度",
+
+  "camera_sprint_speed.name": "镜头加速移动速度",
+  "camera_sprint_speed.description": "按住 Shift 键时镜头快速移动的速度",
+
+  "camera_mouse_sensitivity.name": "镜头鼠标灵敏度",
+  "camera_mouse_sensitivity.description": "自由视角下鼠标转向的灵敏度",
+
+  "camera_zoom_speed.name": "镜头滚轮缩放速度",
+  "camera_zoom_speed.description": "使用鼠标滚轮前后推进镜头时的速度",
+
+  "camera_zoom_sprint_speed.name": "镜头滚轮加速缩放速度",
+  "camera_zoom_sprint_speed.description": "按住 Shift 键并使用鼠标滚轮前后推进镜头时的速度",
+
+  "camera_height_movement.name": "启用镜头高度移动键",
+  "camera_height_movement.description": "启用或禁用镜头高度移动快捷键（默认为 Q、E、R、F）。\n如果你希望在自由视角模式下让角色侧身探头，禁用此项会很有用。",
+
+  "camera_mousewheel_zoom.name": "启用鼠标滚轮缩放",
+  "camera_mousewheel_zoom.description": "启用或禁用鼠标滚轮控制镜头前后移动。如果觉得容易误触可以关闭此项。",
+
+  "remember_last_position.name": "记住上次镜头位置",
+  "remember_last_position.description": "启用后，再次进入自由视角模式时，镜头会恢复到上次退出自由视角时保存的位置。"
+}
