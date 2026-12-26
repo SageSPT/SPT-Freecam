@@ -37,20 +37,26 @@
 
     <ItemGroup>
       <OutputDLL Include="$(TargetPath)" />
+      <LocaleFiles Include="$(ProjectDir)locales\*.json" />
     </ItemGroup>
 
     <Copy SourceFiles="@(OutputDLL)"
           DestinationFolder="$(TarkovDir)BepInEx\plugins\$(ProjectName)\" />
+    <Copy SourceFiles="@(LocaleFiles)"
+          DestinationFolder="$(TarkovDir)BepInEx\plugins\$(ProjectName)\locales\" />
 
-   <RemoveDir Directories="$(ReleaseRoot)" />
+    <RemoveDir Directories="$(ReleaseRoot)" />
 
     <Copy SourceFiles="@(OutputDLL)"
           DestinationFolder="$(ReleaseRoot)BepInEx\plugins\$(ProjectName)\" />
+    <Copy SourceFiles="@(LocaleFiles)"
+          DestinationFolder="$(ReleaseRoot)BepInEx\plugins\$(ProjectName)\locales\" />
 
-   <MakeDir Directories="$(ProjectDir)release" />
+    <MakeDir Directories="$(ProjectDir)release" />
 
     <Delete Files="$(ZipFile)" Condition="Exists('$(ZipFile)')" />
 
-    <Exec Command='$(SevenZipExe) a -t7z "$(ZipFile)" "$(ReleaseRoot)*" -mx=5 -m0=lzma2' />
+    <Exec Command='$(SevenZipExe) a -t7z "$(ZipFile)" "$(ReleaseRoot)*" -mx=5 -m0=lzma2'
+          Condition="Exists('C:\Program Files\7-Zip\7z.exe')" />
   </Target>
 </Project>

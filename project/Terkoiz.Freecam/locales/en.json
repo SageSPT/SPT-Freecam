@@ -1,0 +1,52 @@
+{
+  "section.general": "General",
+  "section.fall_damage": "Fall Damage",
+  "section.keybinds": "Keybinds",
+  "section.camera_settings": "Camera Settings",
+  "section.toggles": "Toggles",
+
+  "language.name": "Language",
+  "language.description": "Select the display language for configuration menus. 'Auto' detects your system language. Additional .json files can be placed in the locales folder.",
+
+  "global_disable_fall_damage.name": "Globally Disable Fall Damage",
+  "global_disable_fall_damage.description": "Completely disables fall damage. This is the safest option for using freecam. Will fully override the 'Smart Fall Damage Prevention' setting.",
+
+  "smart_disable_fall_damage.name": "Smart Fall Damage Prevention",
+  "smart_disable_fall_damage.description": "Fall damage will only be disabled after using teleport, until your player lands. Less cheat-y way to save yourself from fall damage, but might sometimes be unreliable.",
+
+  "toggle_freecam.name": "Toggle Freecam",
+  "toggle_freecam.description": "The keyboard shortcut that toggles Freecam",
+
+  "toggle_freecam_controls.name": "Toggle Freecam Controls",
+  "toggle_freecam_controls.description": "The keyboard shortcut that toggles Freecam Controls",
+
+  "teleport_to_camera.name": "Teleport To Camera",
+  "teleport_to_camera.description": "The keyboard shortcut that teleports the player to camera position",
+
+  "toggle_ui.name": "Toggle UI",
+  "toggle_ui.description": "The keyboard shortcut that toggles the game UI",
+
+  "camera_speed.name": "Camera Speed",
+  "camera_speed.description": "The speed at which the camera will move normally",
+
+  "camera_sprint_speed.name": "Camera Sprint Speed",
+  "camera_sprint_speed.description": "The speed at which the camera will move when the Shift key is held down",
+
+  "camera_mouse_sensitivity.name": "Camera Mouse Sensitivity",
+  "camera_mouse_sensitivity.description": "Camera free look mouse sensitivity",
+
+  "camera_zoom_speed.name": "Camera Zoom Speed",
+  "camera_zoom_speed.description": "Amount to zoom the camera when using the mouse wheel",
+
+  "camera_zoom_sprint_speed.name": "Camera Zoom Sprint Speed",
+  "camera_zoom_sprint_speed.description": "Amount to zoom the camera when using the mouse wheel while holding Shift",
+
+  "camera_height_movement.name": "Camera Height Movement Keys",
+  "camera_height_movement.description": "Enables or disables the camera height movement keys, which default to Q, E, R, F.\nUseful to disable if you want to let your character lean in Freecam mode",
+
+  "camera_mousewheel_zoom.name": "Camera Mousewheel Zoom",
+  "camera_mousewheel_zoom.description": "Enables or disables camera movement on mousewheel scroll. Just in case you find it annoying and want that disabled.",
+
+  "remember_last_position.name": "Remember Last Camera Position",
+  "remember_last_position.description": "If enabled, returning to Freecam mode will put the camera to it's last position which is saved when exiting Freecam mode."
+}
